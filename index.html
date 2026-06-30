@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kashmiri Jewels - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="logo">Kashmiri Jewels</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Cart (<span id="cart-count">0</span>)</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <h1>Welcome to Kashmiri Jewels</h1>
+    <p>We sell handmade jewelry from Kashmir. Traditional designs at good prices.</p>
+    <a href="products.html">Shop Now</a>
+</div>
+
+<div class="section-wrapper">
+    <h2 class="section-title">Featured Products</h2>
+</div>
+
+<div class="product-grid">
+
+    <div class="product-card">
+        <img src="https://placehold.co/200x160?text=Gold+Necklace" alt="Gold Necklace">
+        <h3>Gold Kashmiri Necklace</h3>
+        <p class="price">Rs. 4,500</p>
+        <button onclick="addToCart('Gold Kashmiri Necklace')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://placehold.co/200x140?text=Earrings" alt="Earrings">
+        <h3>Traditional Earrings</h3>
+        <p class="price">Rs. 1,800</p>
+        <button onclick="addToCart('Traditional Earrings')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://placehold.co/200x170?text=Silver+Ring" alt="Silver Ring">
+        <h3>Silver Filigree Ring</h3>
+        <p class="price">Rs. 950</p>
+        <button onclick="addToCart('Silver Filigree Ring')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://placehold.co/200x155?text=Bangles" alt="Bangles">
+        <h3>Copper Bangles Set</h3>
+        <p class="price">Rs. 2,200</p>
+        <button onclick="addToCart('Copper Bangles Set')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://placehold.co/200x165?text=Pendant" alt="Pendant">
+        <h3>Stone Pendant</h3>
+        <p class="price">Rs. 1,350</p>
+        <button onclick="addToCart('Stone Pendant')">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://placehold.co/200x150?text=Bracelet" alt="Bracelet">
+        <h3>Gold Plated Bracelet</h3>
+        <p class="price">Rs. 3,100</p>
+        <button onclick="addToCart('Gold Plated Bracelet')">Add to Cart</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2024 Kashmiri Jewels. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
